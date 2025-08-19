@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>contact</title>
+    <script type="module" crossorigin src="/week7-mission8/assets/main-BnfQmQQJ.js"></script>
+    <link rel="stylesheet" crossorigin href="/week7-mission8/assets/main-BAjnyScv.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-light p-3 py-lg-4 fixed-top">
+  <div class="container position-relative">
+    <div class="d-flex me-auto">
+      <h1 class="logo me-lg-6"><a href="index.html">#ZOBAA</a></h1>
+      <form
+        class="position-relative text-neutral-60 ms-auto z-1 d-none d-lg-block"
+        style="width: 400px"
+      >
+        <i
+          class="bi bi-search position-absolute top-50 start-0 translate-middle-y ps-3"
+        ></i>
+        <input
+          class="form-control py-2 px-3 ps-8 border-neutral-40"
+          type="search"
+          placeholder="搜尋景點、地點或城市"
+          aria-label=".form-control-lg searchBar-lg"
+          id="searchBar-lg"
+        />
+      </form>
+    </div>
+    <div class="position-absolute start-0 end-0">
+      <div class="collapse" id="collapseSearch">
+        <div class="d-flex align-items-center">
+          <form class="position-relative text-neutral-60 ms-auto w-100 z-1 me-1 ">
+            <i
+              class="bi bi-search position-absolute top-50 start-0 translate-middle-y ps-3"
+            ></i>
+            <input
+              class="form-control py-2 px-3 ps-8"
+              type="search"
+              placeholder="搜尋景點、地點或城市"
+              aria-label=".form-control searchBar"
+              id="searchBar"
+            />
+          </form>
+          <button
+            type="button"
+            class="bg-white border-0 p-2"
+            data-bs-toggle="collapse"
+            data-bs-target="#collapseSearch"
+            aria-expanded="true"
+            aria-controls="collapseSearch"
+          >
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+    <button
+      type="button"
+      class="btn p-2 d-lg-none"
+      data-bs-toggle="collapse"
+      data-bs-target="#collapseSearch"
+      aria-expanded="false"
+      aria-controls="collapseSearch"
+    >
+      <i class="bi bi-search align-bottom"></i>
+    </button>
+    <button type="button" class="btn py-2 px-3 me-2">
+      <i class="bi bi-cart align-bottom position-relative">
+        <span
+          class="cartTag position-absolute top-0 start-100 translate-middle badge rounded-circle bg-alert-100"
+        >
+          2
+          <span class="visually-hidden">cart items</span>
+        </span>
+      </i>
+    </button>
+    <button type="button" class="btn btn-primary py-4 px-7 d-none d-lg-block fw-bold">
+      登入/註冊
+    </button>
+    <button
+      class="btn border-0 p-2 d-lg-none"
+      type="button"
+      data-bs-toggle="offcanvas"
+      data-bs-target="#offcanvasNavbar"
+      aria-controls="offcanvasNavbar"
+    >
+      <i class="bi bi-list"></i>
+    </button>
+    <div
+      class="offcanvas offcanvas-end "
+      style="height: 100vh;"
+      tabindex="-1"
+      id="offcanvasNavbar"
+      aria-labelledby="offcanvasNavbarLabel"
+    >
+      <div class="offcanvas-header">
+        <div class="userImg">
+          <img src="" alt="">
+        </div>
+        <button
+          type="button"
+          class="btn-close text-reset d-block "
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        >
+        </button>
+        <!-- <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Offcanvas</h5> -->
+      </div>
+      <div class="offcanvas-body px-6">
+        <div class="d-flex border-bottom align-items-center pb-4">
+          <div class="me-3 bg-primary-40 rounded-circle d-flex align-items-center justify-content-center" style="width: 32px;height: 32px;">
+            <i class="bi bi-person-circle d-block text-primary-10" ></i>
+          </div>
+          <div>
+            <h3 class="fw-bold fs-7 lh-base">訪客</h3>
+            <p class="lh-base">未登入</p>
+          </div>
+        </div>
+        <div class="mt-6">
+          <h3 class="mb-1 fw-bold fs-6">歡迎來到 ZOBAA</h3>
+          <p>加入會員即可立即訂購、收藏行程，並享相關優惠好禮。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+    <h1>我是contact</h1>
+    <footer class="footer  bg-black">
+    <div class="container ">
+        <div class="linkGroup">
+            <h2 class="logo mb-7"><a href="#">#ZOBAA</a></h2>
+            <ul class="list-group list-group-horizontal-md mb-8">
+                <li class="list-group-item-black border-0 me-md-7 mb-4 mb-md-0"><a href="#" class="text-white">常見問題</a></li>
+                <li class="list-group-item-black border-0 me-md-7 mb-4 mb-md-0"><a href="#" class="text-white">關於我們</a></li>
+                <li class="list-group-item-black border-0 me-md-7 mb-4 mb-md-0"><a href="#" class="text-white">隱私權政策</a></li>
+                <li class="list-group-item-black border-0 "><a href="#" class="text-white">使用者條款</a></li>
+            </ul>
+        </div>
+        <!-- <div class="snsGroup">
+            <div class="btn-group" role="group" aria-label="Basic outlined example">
+                <button type="button" class="btn btn-outline-primary rounded-circle border-white">Left</button>
+                <button type="button" class="btn btn-outline-primary rounded-circle border-white">Middle</button>
+                <button type="button" class="btn btn-outline-primary border-white rounded-circle"><i class="bi bi-facebook"></i></button>
+            </div>
+        </div> -->
+        <div class="copyright text-white fs-8">
+            <p>copyright © 2025 ZOBAA 旅遊網站 All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+  </body>
+</html>

@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>index</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script type="module" crossorigin src="/week7-mission8/assets/main-BnfQmQQJ.js"></script>
+    <link rel="stylesheet" crossorigin href="/week7-mission8/assets/main-BAjnyScv.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-light p-3 py-lg-4 fixed-top">
+  <div class="container position-relative">
+    <div class="d-flex me-auto">
+      <h1 class="logo me-lg-6"><a href="index.html">#ZOBAA</a></h1>
+      <form
+        class="position-relative text-neutral-60 ms-auto z-1 d-none d-lg-block"
+        style="width: 400px"
+      >
+        <i
+          class="bi bi-search position-absolute top-50 start-0 translate-middle-y ps-3"
+        ></i>
+        <input
+          class="form-control py-2 px-3 ps-8 border-neutral-40"
+          type="search"
+          placeholder="搜尋景點、地點或城市"
+          aria-label=".form-control-lg searchBar-lg"
+          id="searchBar-lg"
+        />
+      </form>
+    </div>
+    <div class="position-absolute start-0 end-0">
+      <div class="collapse" id="collapseSearch">
+        <div class="d-flex align-items-center">
+          <form class="position-relative text-neutral-60 ms-auto w-100 z-1 me-1 ">
+            <i
+              class="bi bi-search position-absolute top-50 start-0 translate-middle-y ps-3"
+            ></i>
+            <input
+              class="form-control py-2 px-3 ps-8"
+              type="search"
+              placeholder="搜尋景點、地點或城市"
+              aria-label=".form-control searchBar"
+              id="searchBar"
+            />
+          </form>
+          <button
+            type="button"
+            class="bg-white border-0 p-2"
+            data-bs-toggle="collapse"
+            data-bs-target="#collapseSearch"
+            aria-expanded="true"
+            aria-controls="collapseSearch"
+          >
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+    <button
+      type="button"
+      class="btn p-2 d-lg-none"
+      data-bs-toggle="collapse"
+      data-bs-target="#collapseSearch"
+      aria-expanded="false"
+      aria-controls="collapseSearch"
+    >
+      <i class="bi bi-search align-bottom"></i>
+    </button>
+    <button type="button" class="btn py-2 px-3 me-2">
+      <i class="bi bi-cart align-bottom position-relative">
+        <span
+          class="cartTag position-absolute top-0 start-100 translate-middle badge rounded-circle bg-alert-100"
+        >
+          2
+          <span class="visually-hidden">cart items</span>
+        </span>
+      </i>
+    </button>
+    <button type="button" class="btn btn-primary py-4 px-7 d-none d-lg-block fw-bold">
+      登入/註冊
+    </button>
+    <button
+      class="btn border-0 p-2 d-lg-none"
+      type="button"
+      data-bs-toggle="offcanvas"
+      data-bs-target="#offcanvasNavbar"
+      aria-controls="offcanvasNavbar"
+    >
+      <i class="bi bi-list"></i>
+    </button>
+    <div
+      class="offcanvas offcanvas-end "
+      style="height: 100vh;"
+      tabindex="-1"
+      id="offcanvasNavbar"
+      aria-labelledby="offcanvasNavbarLabel"
+    >
+      <div class="offcanvas-header">
+        <div class="userImg">
+          <img src="" alt="">
+        </div>
+        <button
+          type="button"
+          class="btn-close text-reset d-block "
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        >
+        </button>
+        <!-- <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Offcanvas</h5> -->
+      </div>
+      <div class="offcanvas-body px-6">
+        <div class="d-flex border-bottom align-items-center pb-4">
+          <div class="me-3 bg-primary-40 rounded-circle d-flex align-items-center justify-content-center" style="width: 32px;height: 32px;">
+            <i class="bi bi-person-circle d-block text-primary-10" ></i>
+          </div>
+          <div>
+            <h3 class="fw-bold fs-7 lh-base">訪客</h3>
+            <p class="lh-base">未登入</p>
+          </div>
+        </div>
+        <div class="mt-6">
+          <h3 class="mb-1 fw-bold fs-6">歡迎來到 ZOBAA</h3>
+          <p>加入會員即可立即訂購、收藏行程，並享相關優惠好禮。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+    <main>
+      <section class="banner">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-10 mx-auto extra-p">
+              <h3
+                class="fs-7 fs-lg-6 fw-bold text-primary-100 bg-primary-10 d-inline-block p-2 rounded-2 mb-3"
+              >
+                ZOBAA 旅行推薦平台
+              </h3>
+              <h2 class="fs-3 fs-lg-0 fw-bold text-primary-100 mb-2 mb-lg-6">
+                <span class="d-block mb-1 mb-lg-0 d-lg-inline">用旅行，</span
+                ><span class="d-block d-lg-inline">收藏世界的樣子</span>
+              </h2>
+              <p class="fw-bold text-primary-80 mb-6 fs-lg-6">
+                ZOBAA
+                整合熱門景點推薦、即時優惠、獨家行程，從比價到訂購，一次完成你的完美出遊計畫。
+              </p>
+              <form
+                class="position-relative text-neutral-60 z-1 w-100"
+                style="max-width: 720px"
+              >
+                <i
+                  class="bi bi-search position-absolute top-50 start-0 translate-middle-y ps-3"
+                ></i>
+                <input
+                  class="form-control py-5 px-3 ps-8 rounded-3"
+                  type="search"
+                  placeholder="搜尋景點、地點或城市"
+                  aria-label=".form-control-lg searchBar-lg"
+                  id="searchBar-lg"
+                />
+                <button
+                  class="position-absolute top-50 end-0 translate-middle-y me-2 border-0 bg-primary-100 text-white py-3 px-4 rounded-3"
+                >
+                  開始探索旅程
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="recommand">
+        <div class="container py-8 py-lg-13">
+          <div class="row">
+            <div class="col-lg-10 text-white mx-auto extra-p">
+              <div
+                class="d-lg-flex justify-content-between align-items-center mb-lg-12"
+              >
+                <h2 class="fs-3 fw-bold mb-6 fs-lg-1 mb-lg-0">
+                  <span class="d-block">你的</span
+                  ><span class="d-block">專屬推薦</span>
+                </h2>
+                <div class="mb-8 mb-lg-0">
+                  <div class="mb-3 fs-8 fw-bold">
+                    <p class="mb-1">來看我們的精選推薦行程，滿意度高達 99.2%</p>
+                    <p>給自己一個難忘的旅遊行程吧！</p>
+                  </div>
+                  <p class="fs-8">
+                    <a href="#"
+                      >查看全部行程<i class="bi bi-arrow-right ms-2"></i
+                    ></a>
+                  </p>
+                </div>
+              </div>
+              <div class="container d-flex overflow-x-auto">
+                <div class="card bg-dark text-white">
+                  <img
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/index/recommend.png?raw=true"
+                    class="card-img rounded-5"
+                    alt="recommandImg"
+                  />
+                  <div
+                    class="card-img-overlay d-flex flex-column justify-content-end"
+                  >
+                    <h3 class="card-title fs-4 fw-bold mb-2">峇里島渡假漫遊</h3>
+                    <p class="card-text fs-8 mb-6">
+                      精選五星級海灘度假村，專屬私人管家服務，讓您徹底放鬆身心。
+                    </p>
+                    <button
+                    class="btn bg-white rounded-pill d-flex justify-content-between fw-bold"
+                    type="button"
+                    >
+                      訂購行程
+                      <i class="bi bi-arrow-right"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="card bg-dark text-white">
+                  <img
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/index/recommend-1.png?raw=true"
+                    class="card-img rounded-5"
+                    alt="recommandImg-1"
+                  />
+                  <div
+                    class="card-img-overlay d-flex flex-column justify-content-end"
+                  >
+                    <h3 class="card-title fs-4 fw-bold mb-2">日本深度賞櫻計畫</h3>
+                    <p class="card-text fs-8 mb-6">
+                      春季限定，東京、京都、大阪賞櫻之旅，體驗日本文化的精髓。
+                    </p>
+                    <button
+                    class="btn bg-white rounded-pill d-flex justify-content-between fw-bold"
+                    type="button"
+                    >
+                      訂購行程
+                      <i class="bi bi-arrow-right"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="card bg-dark text-white">
+                  <img
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/index/recommend-2.png?raw=true"
+                    class="card-img rounded-5"
+                    alt="recommandImg-2"
+                  />
+                  <div
+                    class="card-img-overlay d-flex flex-column justify-content-end"
+                  >
+                    <h3 class="card-title fs-4 fw-bold mb-2">紐西蘭雪山探險</h3>
+                    <p class="card-text fs-8 mb-6">
+                      探索南島壯麗的自然風光，體驗各種極限運動和戶外活動。
+                    </p>
+                    <button
+                    class="btn bg-white rounded-pill d-flex justify-content-between fw-bold"
+                    type="button"
+                    >
+                      訂購行程
+                      <i class="bi bi-arrow-right"></i>
+                    </button>
+                  </div>
+                </div>                                
+                <div class="card bg-dark text-white">
+                  <img
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/index/recommend-3.png?raw=true"
+                    class="card-img rounded-5"
+                    alt="recommandImg-3"
+                  />
+                  <div
+                    class="card-img-overlay d-flex flex-column justify-content-end"
+                  >
+                    <h3 class="card-title fs-4 fw-bold mb-2">摩洛哥迷幻之旅</h3>
+                    <p class="card-text fs-8 mb-6">
+                      漫步沙漠與古城之間，探索千年文化與色彩繽紛的市集風情。
+                    </p>
+                    <button
+                    class="btn bg-white rounded-pill d-flex justify-content-between fw-bold"
+                    type="button"
+                    >
+                      訂購行程
+                      <i class="bi bi-arrow-right"></i>
+                    </button>
+                  </div>
+                </div>                             
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="tripDiscount">
+        <div class="container py-8 py-lg-13">
+          <div class="row">
+            <div class="d-lg-flex flex-row-reverse justify-content-between align-items-center">
+              <div class="discountContent pb-8">
+                <h2 class="fw-bold fs-lg-1 text-primary-100">ZOBAA!</h2>
+                <h3 class="fw-bold fs-lg-1 text-primary-100">踏上旅程的</h3>
+                <h3 class="mb-6 fw-bold fs-lg-1 text-primary-100">第一站</h3>
+                <div class="text-neutral-60">
+                  <p>探索最熱門的旅遊主題，</p>
+                  <p>從旅人必備攻略到獨家優惠，</p>
+                  <p>全都為你精挑細選。</p>
+                </div>
+              </div>
+              <div class="card-group col-lg-6 flex-lg-wrap">
+                <div class="d-lg-flex mb-lg-5">
+                  <div class="card col-12 card-lg-calc rounded-5 me-lg-6 mb-4">
+                    <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/index/intro-1.png?raw=true" class="card-img-top" alt="introImg-1">
+                    <div class="card-body p-6">
+                      <h5 class="card-title mb-2 fw-bold fs-6">ZOBAA 專屬推薦行程</h5>
+                      <p class="card-text">嚴選深度行程，豐富旅行靈感</p>
+                    </div>
+                  </div>
+                  <div class="card col-12 card-lg-calc rounded-5 mb-4">
+                    <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/index/intro-2.png?raw=true" class="card-img-top" alt="introImg-2">
+                    <div class="card-body p-6">
+                      <h5 class="card-title mb-2 fw-bold fs-6">旅人攻略集合</h5>
+                      <p class="card-text">景點、交通、私房景點一次掌握</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-lg-flex transformRight position-relative">
+                  <div class="card col-12 card-lg-calc rounded-5 me-lg-6 mb-4">
+                    <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/index/intro-3.png?raw=true" class="card-img-top" alt="introImg-3">
+                    <div class="card-body p-6">
+                      <h5 class="card-title mb-2 fw-bold fs-6">優惠機票、酒店</h5>
+                      <p class="card-text">即時比價，聰明出發不踩雷</p>
+                    </div>
+                  </div>
+                  <div class="card col-12 card-lg-calc rounded-5 mb-4">
+                    <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/index/intro-4.png?raw=true" class="card-img-top" alt="introImg-4">
+                    <div class="card-body p-6">
+                      <h5 class="card-title mb-2 fw-bold fs-6">銀行專屬優惠</h5>
+                      <p class="card-text">使用指定卡別享受獨家旅遊好康</p>
+                    </div>
+                  </div>                            
+                  <div class="position-absolute deco-text d-none d-lg-block">
+                  </div>              
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+      <div class="decoBg-triangle">
+      </div>
+      <section class="tourMap">
+        <div class="container py-13">
+          <div class="row">
+            <div class="mapContent mb-8 d-lg-flex justify-content-between align-items-center">
+              <div class="heading mb-6">
+                <h2 class="fs-3 fw-bold fs-lg-0 position-relative d-inline-block">
+                  <span>今年旅行的</span>
+                  <img class="position-absolute top-0 start-100 translate-middle-y bg-text1" src="/week7-mission8/assets/bg-text1-BkD39oDU.svg" alt="bg-text1">
+                </h2>
+                <h2 class="fs-3 fw-bold mb-6 fs-lg-0">靈感地圖</h2>
+                <div class="areaSelect d-flex ">
+                  <!-- 全部 -->
+                  <input type="radio" class="btn-check" name="tourMap" id="all" autocomplete="off" checked>
+                  <label class="btn btn-outline-primary py-2 px-4 border-0 me-2" for="all">全部</label>
+                  <!-- 亞洲 -->
+                  <input type="radio" class="btn-check" name="tourMap" id="asia" autocomplete="off">
+                  <label class="btn btn-outline-primary py-2 px-4 border-0 me-2" for="asia">亞洲</label>
+                  <!--歐洲  -->
+                  <input type="radio" class="btn-check" name="tourMap" id="europe" autocomplete="off">
+                  <label class="btn btn-outline-primary py-2 px-4 border-0 me-2" for="europe">歐洲</label>
+                  <!-- 美洲 -->
+                  <input type="radio" class="btn-check" name="tourMap" id="america" autocomplete="off">
+                  <label class="btn btn-outline-primary py-2 px-4 border-0 me-2" for="america">美洲</label>
+                  <!-- 大洋洲 -->
+                  <input type="radio" class="btn-check" name="tourMap" id="oceania" autocomplete="off">
+                  <label class="btn btn-outline-primary py-2 px-4 border-0 me-2" for="oceania">大洋洲</label>
+                  <!-- 非洲 -->
+                  <input type="radio" class="btn-check" name="tourMap" id="africa" autocomplete="off">
+                  <label class="btn btn-outline-primary py-2 px-4 border-0 me-2" for="africa">非洲</label>
+                </div>
+              </div>
+              <p class="text-primary-100 fs-lg-6">
+                來自旅人搜尋、收藏與討論最多的目的地排行榜，<br>
+                一場風格與故事感兼具的靈感旅行，就從這裡開始。
+              </p>
+            </div>
+<!-- 輪播頁面未完成 差LG頁面上標籤，字會被切掉-->
+            <div class="container">
+              <!-- Swiper container -->
+              <div class="swiper">
+                <div class="swiper-wrapper mb-8">
+                  <div class="swiper-slide">
+                    <div class="card h-100">
+                      <div class="d-lg-flex p-4">
+                        <div class="position-relative mb-lg-0 me-lg-6">
+                          <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/index/map-1.png?raw=true" class="card-img-top img-rwd mb-2 " alt="map-1">
+                          <p class="position-absolute top-0 start-0 translate-middle slide-number">1</p>
+                        </div>
+                        <div class="card-body p-0">
+                          <div class="badgeContainer mb-2">
+                            <span class="badge bg-primary-10 me-2"><a href="#" class="card-link">亞洲</a></span>
+                            <span class="badge bg-primary-10"><a href="#" class="card-link">日本京都</a></span>
+                          </div>
+                          <h3 class="card-title fs-3 fw-bold mb-2 fs-lg-1">走進四季交織的文化時光</h3>
+                          <p class="card-text text-neutral-80 mb-6 mb-lg-8">穿過紅葉與古寺的交錯，感受從櫻花盛開到秋楓染紅的日式浪漫。</p>
+                          <div class="d-lg-flex mb-6 mb-lg-8 align-items-center">
+                            <span class="badge bg-primary-10 mb-2 me-lg-3"><a href="#" class="card-link">ZOBAA 建議</a></span>
+                            <p class="text-primary-100 ">賞楓最佳時間是 11 月中旬，推薦清水寺和南禪寺一帶 🍁</p>
+                          </div>
+                          <a href="#" class="btn btn-dark rounded-pill w-100 d-flex justify-content-between lh-base">立即探索魅力古都<i class="bi bi-arrow-right-circle-fill"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="card h-100">
+                      <div class="d-lg-flex p-4">
+                        <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/index/map-2.png?raw=true" class="card-img-top mb-2 img-rwd mb-lg-0 me-lg-6 " alt="map-2">
+                        <div class="card-body p-0">
+                          <div class="badgeContainer mb-2">
+                            <span class="badge bg-primary-10 me-2"><a href="#" class="card-link">亞洲</a></span>
+                            <span class="badge bg-primary-10"><a href="#" class="card-link">南韓首爾</a></span>
+                          </div>
+                          <h3 class="card-title fs-3 fw-bold mb-2 fs-lg-1">從街邊美食到韓劇場景</h3>
+                          <p class="card-text text-neutral-80 mb-6 mb-lg-8">白天在弘大小巷探店，夜晚登上南山塔俯瞰整座城市的閃爍。</p>
+                          <div class="d-lg-flex mb-6 mb-lg-8 align-items-center">
+                            <span class="badge bg-primary-10 mb-2 me-lg-3"><a href="#" class="card-link">ZOBAA 建議</a></span>
+                            <p class="text-primary-100">弘大周邊週五傍晚最熱鬧，小吃與街頭藝人齊發✨</p>
+                          </div>
+                          <a href="#" class="btn btn-dark rounded-pill w-100 d-flex justify-content-between lh-base">感受韓系風格日常<i class="bi bi-arrow-right-circle-fill"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="card h-100">
+                      <div class="d-lg-flex p-4">
+                        <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/index/map-3.png?raw=true" class="card-img-top mb-2 img-rwd mb-lg-0 me-lg-6" alt="map-3">
+                        <div class="card-body p-0">
+                          <div class="badgeContainer mb-2">
+                            <span class="badge bg-primary-10 me-2"><a href="#" class="card-link">歐洲</a></span>
+                            <span class="badge bg-primary-10"><a href="#" class="card-link">法國巴黎</a></span>
+                          </div>
+                          <h3 class="card-title fs-3 fw-bold mb-2 fs-lg-1">在藝術與咖啡香中迷路</h3>
+                          <p class="card-text text-neutral-80 mb-6 mb-lg-8">穿梭左岸書店與畫廊，任由麵包香與建築細節擁抱你的步伐。</p>
+                          <div class="d-lg-flex mb-6 mb-lg-8 align-items-center">
+                            <span class="badge bg-primary-10 mb-2 me-lg-3"><a href="#" class="card-link">ZOBAA 建議</a></span>
+                            <p class="text-primary-100">走進瑪黑區，最容易與巴黎風格不期而遇 ☕️</p>
+                          </div>
+                          <a href="#" class="btn btn-dark rounded-pill w-100 d-flex justify-content-between lh-base">立即探索魅力古都<i class="bi bi-arrow-right-circle-fill"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="card h-100">
+                      <div class="d-lg-flex p-4">
+                        <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/index/map-4.png?raw=true" class="card-img-top mb-2 img-rwd mb-lg-0 me-lg-6" alt="map-4">
+                        <div class="card-body p-0">
+                          <div class="badgeContainer mb-2">
+                            <span class="badge bg-primary-10 me-2"><a href="#" class="card-link">大洋洲</a></span>
+                            <span class="badge bg-primary-10"><a href="#" class="card-link">澳洲雪梨</a></span>
+                          </div>
+                          <h3 class="card-title fs-3 fw-bold mb-2 fs-lg-1">城市與大自然的交會</h3>
+                          <p class="card-text text-neutral-80 mb-6 mb-lg-8">清晨在海灘做瑜珈，午後漫步歌劇院，享受城市的節奏與野性的呼喚。</p>
+                          <div class="d-lg-flex mb-6 mb-lg-8 align-items-center">
+                            <span class="badge bg-primary-10 mb-2 me-lg-3"><a href="#" class="card-link">ZOBAA 建議</a></span>
+                            <p class="text-primary-100">別錯過傍晚在雪梨港看日落＋欣賞歌劇院夜燈 ✨</p>
+                          </div>
+                          <a href="#" class="btn btn-dark rounded-pill w-100 d-flex justify-content-between lh-base">立即探索魅力古都<i class="bi bi-arrow-right-circle-fill"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="card h-100">
+                      <div class="d-lg-flex p-4">
+                        <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/index/map-5.png?raw=true" class="card-img-top mb-2 img-rwd mb-lg-0 me-lg-6" alt="map-5">
+                        <div class="card-body p-0">
+                          <div class="badgeContainer mb-2">
+                            <span class="badge bg-primary-10 me-2"><a href="#" class="card-link">歐洲</a></span>
+                            <span class="badge bg-primary-10"><a href="#" class="card-link">法國巴黎</a></span>
+                          </div>
+                          <h3 class="card-title fs-3 fw-bold mb-2 fs-lg-1">穿越千年時光的沙漠冒險</h3>
+                          <p class="card-text text-neutral-80 mb-6 mb-lg-8">乘著駱駝走過古老遺跡，抬頭仰望太陽神的光芒，在歷史與傳說之間迷失。</p>
+                          <div class="d-lg-flex mb-6 mb-lg-8 align-items-center">
+                            <span class="badge bg-primary-10 mb-2 me-lg-3"><a href="#" class="card-link">ZOBAA 建議</a></span>
+                            <p class="text-primary-100">建議早上 8 點前到吉薩金字塔，避開人潮與烈日 ☀️</p>
+                          </div>
+                          <a href="#" class="btn btn-dark rounded-pill w-100 d-flex justify-content-between lh-base">立即探索魅力古都<i class="bi bi-arrow-right-circle-fill"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- 小圓點 -->
+                <div class="swiper-pagination"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="decoBg-triangle-reverse ">
+      </div>
+      <section class="journey">
+        <div class="container py-8 py-lg-13 ">
+          <div class="mb-8 text-primary-100 mb-8 mb-lg-12">
+            <h3 class="fs-3 mb-2 fs-lg-0 fw-bold position-relative">
+              <span class="position-relative z-2">搜尋墨爾本嗎？</span> 
+              <img class="bg-deco position-absolute z-1 top-0 start-0 translate-middle" src="data:image/svg+xml,%3csvg%20width='105'%20height='120'%20viewBox='0%200%20105%20120'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M54.0637%20120L73.7512%200H92.5012L72.8137%20120H54.0637ZM0.333252%2090.2344L3.43872%2071.4844H97.1887L94.0832%2090.2344H0.333252ZM11.8762%20120L31.5637%200H50.3137L30.6262%20120H11.8762ZM7.18872%2048.5156L10.3528%2029.7656H104.103L100.939%2048.5156H7.18872Z'%20fill='%23F3EEEC'/%3e%3c/svg%3e" alt="bg-deco">
+            </h3>
+            <h3 class="fs-3 fs-lg-0 fw-bold">來點行程參考！</h3>
+          </div>
+          <div class="container p-0">
+            <div class="swiper mySwiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="card border-0">
+                    <div class="position-relative mb-4">
+                      <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/index/journey-1.png?raw=true" class="card-img-top rounded-5" alt="journey-1">
+                      <span class="tagLike position-absolute top-0 end-0 p-4"><i class="bi bi-heart text-white"></i></span>
+                    </div>
+                    <div class="card-body p-0">
+                      <h5 class="card-title fw-bold fs-7 mb-2 lh-base">【獨家優惠】布萊頓彩色小屋＋森林蒸汽火車一日遊</h5>
+                      <div class="d-flex mb-2">
+                        <span class="badge bg-primary-10 me-2 px-2 py-1">即買即用</span>
+                        <span class="badge bg-primary-10 px-2 py-1">5 天前可免費取消</span>
+                      </div>
+                      <div class="d-flex mb-4 pb-4 border-bottom border-neutral-40">
+                        <span class="fs-8 bg-white p-0 pe-3 border-end border-neutral-40  "><i class="bi bi-star-fill me-1" style="color: #F6BD2B;"></i>4.2 <span class="color-neutarl-60">(333)</span></span>
+                        <span class="fs-8 bg-white p-0 ps-3">500+ 個已訂購</span>
+                      </div>  
+                      <p class="fw-bold fs-6 text-primary-100">NT$ 4,220</p>                    
+                      <small class="fs-8" style="color: #808080;"><s>NT$ 5,220</s></small>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="card border-0">
+                    <div class="position-relative mb-4">
+                      <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/index/journey-2.png?raw=true" class="card-img-top rounded-5" alt="journey-2">
+                      <span class="tagLike position-absolute top-0 end-0 p-4"><i class="bi bi-heart text-white"></i></span>
+                    </div>
+                    <div class="card-body p-0">
+                      <h5 class="card-title fw-bold fs-7 mb-2 lh-base" style="height: 48px;">無尾熊動物園＋企鵝歸巢雙享之旅</h5>
+                      <div class="d-flex mb-2">
+                        <span class="badge bg-primary-10 me-2 px-2 py-1">即買即用</span>
+                        <span class="badge bg-primary-10 px-2 py-1">5 天前可免費取消</span>
+                      </div>
+                      <div class="d-flex mb-4 pb-4 border-bottom border-neutral-40">
+                        <span class="fs-8 bg-white p-0 pe-3 border-end border-neutral-40  "><i class="bi bi-star-fill me-1" style="color: #F6BD2B;"></i>4.2 <span class="color-neutarl-60">(333)</span></span>
+                        <span class="fs-8 bg-white p-0 ps-3">500+ 個已訂購</span>
+                      </div>  
+                      <p class="fw-bold fs-6 text-primary-100">NT$ 3,890</p>                    
+                      <small class="fs-8" style="color: #808080;"><s>NT$ 4,920</s></small>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="card border-0">
+                    <div class="position-relative mb-4">
+                      <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/index/journey-3.png?raw=true" class="card-img-top rounded-5" alt="journey-3">
+                      <span class="tagLike position-absolute top-0 end-0 p-4"><i class="bi bi-heart text-white"></i></span>
+                    </div>
+                    <div class="card-body p-0">
+                      <h5 class="card-title fw-bold fs-7 mb-2 lh-base">大洋路經典一日遊｜中文導覽！體驗澳洲最夢幻的海岸線</h5>
+                      <div class="d-flex mb-2">
+                        <span class="badge bg-primary-10 me-2 px-2 py-1">中文導覽</span>
+                        <span class="badge bg-primary-10 px-2 py-1">5 天前可免費取消</span>
+                      </div>
+                      <div class="d-flex mb-4 pb-4 border-bottom border-neutral-40">
+                        <span class="fs-8 bg-white p-0 pe-3 border-end border-neutral-40  "><i class="bi bi-star-fill me-1" style="color: #F6BD2B;"></i>4.2 <span class="color-neutarl-60">(333)</span></span>
+                        <span class="fs-8 bg-white p-0 ps-3">500+ 個已訂購</span>
+                      </div>  
+                      <p class="fw-bold fs-6 text-primary-100">NT$ 3,690</p>                    
+                      <small class="fs-8" style="color: #808080;"><s>NT$ 4,500</s></small>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="card border-0">
+                    <div class="position-relative mb-4">
+                      <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/index/journey-4.png?raw=true" class="card-img-top rounded-5" alt="journey-4">
+                      <span class="tagLike position-absolute top-0 end-0 p-4"><i class="bi bi-heart text-white"></i></span>
+                    </div>
+                    <div class="card-body p-0">
+                      <h5 class="card-title fw-bold fs-7 mb-2 lh-base">墨爾本市區導覽｜壁畫巷＋隱藏咖啡廳之旅，體驗本地咖啡文化、隱藏小巷拍照</h5>
+                      <div class="d-flex mb-2">
+                        <span class="badge bg-primary-10 me-2 px-2 py-1">專業導覽</span>
+                        <span class="badge bg-primary-10 px-2 py-1">3 天前可免費取消</span>
+                      </div>
+                      <div class="d-flex mb-4 pb-4 border-bottom border-neutral-40">
+                        <span class="fs-8 bg-white p-0 pe-3 border-end border-neutral-40  "><i class="bi bi-star-fill me-1" style="color: #F6BD2B;"></i>4.2 <span class="color-neutarl-60">(333)</span></span>
+                        <span class="fs-8 bg-white p-0 ps-3">500+ 個已訂購</span>
+                      </div>  
+                      <p class="fw-bold fs-6 text-primary-100">NT$1,280</p>                    
+                      <small class="fs-8" style="color: #808080;"><s>NT$ 2,480</s></small>
+                    </div>
+                  </div>
+                </div>                                
+              </div>
+              <div class="swiper-button-next d-none"></div>
+              <div class="swiper-button-prev d-none"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="marquee d-flex">
+        <p class="fw-bold text-primary-10"># ZOBAA # WHERETOGO # TODAY # ZOBAA # WHERETOGO # TODAY</p>
+      </div>
+      <section class="membership overflow-hidden">
+        <div class="container py-13 position-relative">
+          <!-- 背景圖 -->
+          <div class="d-none d-lg-block">
+            <div class="position-absolute bg-up-circle start-0 top-0 translate-middle">
+            </div>
+          </div>
+          <div class="row">
+            <div class="col">
+              <div class="img mb-2 mb-lg-6">
+                <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/index/card.png?raw=true" alt="card">
+              </div>
+              <div class="d-lg-flex bg-primary-10 p-lg-7 bg-opacity-50 p-6" style="border-radius: 36px;">
+                <div class=" flex-lg-column mb-6 w-lg-50">
+                  <h3 class="fs-5 text-primary-100 fw-bold mb-4 mb-lg-6 fs-lg-1">為什麼選擇 ZOBAA ?</h3>
+                  <p class="fs-8">不只是帶你抵達目的地，更在每一次出發前，替你預想所有細節。</p>
+                  <p class="fs-8 mb-lg-6">ZOBAA 希望你能放心探索世界，把記憶留給旅程本身。</p>
+                  <button type="button" class="btn btn-dark rounded-pill d-flex justify-content-between fw-bold fs-6 d-none d-lg-block py-6 px-7">立即探索我們的精心旅程<i class="bi bi-arrow-right-circle-fill ms-6"></i></button>
+                </div>
+                <div class="d-lg-flex w-lg-50">
+                  <div class="p-6 bg-white px-lg-7 py-lg-11 rounded-4 mb-4 mb-lg-0 w-lg-50 me-lg-4">
+                    <h3 class="text-primary-100 fw-bold fs-3 fs-lg-1 mb-lg-2">8 年<sup>+</sup></h3>
+                    <p class="text-neutral-80 fs-7 fs-lg-6 lh-sm">旅遊企劃經驗</p>
+                  </div>
+                  <div class="p-6 bg-white px-lg-7 py-lg-11 rounded-4 mb-4 mb-lg-0 mb-6 w-lg-50">
+                    <h3 class="text-primary-100 fw-bold fs-3 fs-lg-1 mb-lg-2">30,000<sup>+</sup></h3>
+                    <p class="text-neutral-80 fs-7 fs-lg-6 lh-sm">旅人五星好評</p>
+                  </div>
+                  <button type="button" class="btn btn-dark rounded-pill d-flex justify-content-between d-lg-none w-100 py-4 px-6">立即探索我們的精心旅程<i class="bi bi-arrow-right-circle-fill"></i></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer  bg-black">
+    <div class="container ">
+        <div class="linkGroup">
+            <h2 class="logo mb-7"><a href="#">#ZOBAA</a></h2>
+            <ul class="list-group list-group-horizontal-md mb-8">
+                <li class="list-group-item-black border-0 me-md-7 mb-4 mb-md-0"><a href="#" class="text-white">常見問題</a></li>
+                <li class="list-group-item-black border-0 me-md-7 mb-4 mb-md-0"><a href="#" class="text-white">關於我們</a></li>
+                <li class="list-group-item-black border-0 me-md-7 mb-4 mb-md-0"><a href="#" class="text-white">隱私權政策</a></li>
+                <li class="list-group-item-black border-0 "><a href="#" class="text-white">使用者條款</a></li>
+            </ul>
+        </div>
+        <!-- <div class="snsGroup">
+            <div class="btn-group" role="group" aria-label="Basic outlined example">
+                <button type="button" class="btn btn-outline-primary rounded-circle border-white">Left</button>
+                <button type="button" class="btn btn-outline-primary rounded-circle border-white">Middle</button>
+                <button type="button" class="btn btn-outline-primary border-white rounded-circle"><i class="bi bi-facebook"></i></button>
+            </div>
+        </div> -->
+        <div class="copyright text-white fs-8">
+            <p>copyright © 2025 ZOBAA 旅遊網站 All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+      const swiper = new Swiper('.swiper', {
+        slidesPerView: 'auto',       // 根據 slide 寬度自動顯示
+        spaceBetween: 0,             // 用 margin-right 控制間距
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+            });
+    </script>
+
+  </body>
+</html>
