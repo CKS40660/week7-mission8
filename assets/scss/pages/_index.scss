@@ -1,0 +1,218 @@
+.banner{
+  background-image: url(https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/index/hero-bg.png?raw=true);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 100vh;
+  padding-top: 112px;
+}
+.recommand{
+  background: #221F1E;
+  min-height: 100vh;
+  .card{
+    width: 277px;
+    margin-right: 16px;
+    flex-shrink: 0;
+    @include desktop{
+      flex-shrink: unset;
+      width: 25%;
+      max-width: 416px;
+      height: 600px;
+      transition: width ,0.5s;
+      .btn{
+        opacity: 0;
+        transition: opacity,0.5s;
+      }
+      &:hover{
+        width: 100%;
+        .btn{          
+          opacity: 1;
+        }
+      }
+    }
+    img{
+      height: 100%;
+    }
+  }
+} 
+
+.tripDiscount{
+  @include desktop{
+    background-image: url(/assets/images/deco-bg.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+}
+
+.transformRight{
+  @include desktop{
+    transform: translateX(80px);
+  }
+}
+
+.card-lg-calc{
+  @include desktop{
+    width: calc(50% - 12px);
+    margin-bottom: 0;
+  }
+}
+
+.deco-text{
+  background-image: url(/assets/images/deco-text.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 290px;
+  height: 55px;
+  top: 49px;
+  left:-22px;
+  transform: translatex(-100%);
+}
+
+.decoBg-triangle{
+  width: 100%;
+  height: 40px;
+  background-color: $primary-10;
+  clip-path: polygon(0 100%, 100% 0, 100% 100%);
+  @include desktop{
+    height: 80px;
+  }
+}
+.decoBg-triangle-reverse{
+  width: 100%;
+  height: 40px;
+  background-color: $primary-10;
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+  @include desktop{
+    height: 80px;
+  }
+}
+
+.tourMap{
+  background-color: $primary-10;
+}
+.areaSelect{
+  .btn{
+    background: white;
+    &:hover{
+      background-color: $primary-100;
+      color: white;
+    }
+  }
+}
+
+.bg-text1{
+  width: 130px;
+  @include desktop{
+    width: 170px;
+  }
+}
+
+.swiper-slide {
+  width: 314px;            /* 固定卡片寬度 */
+  @include desktop{
+    width: 746px;
+    height: 444px;
+  }
+  flex-shrink: 0;          /* 不要被壓縮 */
+  margin-right: 16px;      /* 卡片間距 */
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.slide-number{
+  font-size: 100px;
+  font-style: italic;
+  color:#DFD2CD;
+  @include desktop{
+    font-size: 200px;
+  }
+}
+
+.img-rwd{
+  width: 300px;
+  height: 200px;
+  border-radius: 16px;
+  @include desktop{
+    height: 412px;
+    width: 300px;
+    max-width: unset;
+  }
+}
+
+.journey{
+  .swiper-slide{
+    box-shadow: none;
+    width: 306px;
+    height: auto;
+    @include desktop{
+      width: 25%;
+    }
+  }
+}
+
+.tagLike{
+  background-color: #00000066;
+  border-bottom-left-radius:20px;
+  border-top-right-radius:20px;
+}
+
+.bg-deco{
+  width: 48px;
+  @include desktop{
+    width: 120px;
+  }
+}
+
+.marquee {
+  overflow: hidden;
+  p {
+    font-size: 32px;
+    @include desktop{
+      font-size: 130px;
+    }
+    line-height: 1.2;
+    font-style: Poppins;
+    white-space: nowrap;
+    animation-name: marquee;
+    animation-iteration-count:infinite;
+    animation-duration:10s;
+    animation-direction:alternate-reverse;
+    animation-timing-function:linear;
+    @keyframes marquee {
+      from {
+        transform: translateX(0%);
+      }
+      to {
+        transform: translateX(50%);
+      }
+    }
+  }
+}
+
+.membership{
+  background-color:$primary-40;
+  @include desktop{
+    background-image: 
+      url(/assets/images/bg-down-circle.svg),
+      url(/assets/images/bg-line.svg);
+    background-position: right 40px bottom -50% ,center;
+    background-repeat: no-repeat;
+    background-size: 37.5%, 111%;
+  }
+}
+
+.bg-up-circle{
+  width: 800px;
+  height: 800px;
+  background-image: url(/assets/images/bg-up-circle.svg);
+}
+
+
+.w-lg-50{
+  @include desktop{
+    width: 50%;
+  }
+}
+

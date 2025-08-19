@@ -1,0 +1,11 @@
+.logo > a {
+    max-width: 180px;
+    max-height: 30px;
+    text-indent: 101%;
+    overflow: hidden;
+    background-image: url(/assets/images/logo.svg);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    display: block;
+}

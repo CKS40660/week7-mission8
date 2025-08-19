@@ -1,0 +1,27 @@
+$utilities: map-merge(
+    $utilities,
+    (
+        "font-size": map-merge(
+                map-get($utilities, "font-size"),
+                (
+                    responsive: true
+                )
+            )
+    )
+);
+
+$utilities: map-merge(
+    $utilities,
+    (
+        "display-size": (
+            property: font-size,
+            class: dsp,
+            // 會得到 .dsp-1 ~ .dsp-6
+            values: $display-font-sizes,
+            // 直接沿用 Bootstrap 的 display 尺寸表
+            responsive: true // 會長出 .dsp-md-*, .dsp-lg-* …
+        )
+    )
+);
+
+@import "bootstrap/scss/utilities/api";

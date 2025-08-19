@@ -1,0 +1,33 @@
+body {
+    letter-spacing: 0.02em;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+li{
+  list-style:none;
+}
+a {
+  display: inline-block;
+  color: inherit;
+}
+
+
+.extra-p{
+  width: calc(100% + 24px);
+}
+
+@mixin desktop{
+    @media (min-width: 992px) {
+        @content;
+    }
+}
+
+.list-style-disc{
+  li{
+    list-style: disc;
+  }
+}

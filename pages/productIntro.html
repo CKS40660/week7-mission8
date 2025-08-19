@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>about</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/air-datepicker@3.6.0/air-datepicker.css"
+    />
+  </head>
+  <body>
+    <%- include('./layout/header'); -%>
+
+    <main class="productIntro">
+      <div class="container-lg py-lg-12" style="margin-top: 54px;">
+        <div class="row">          
+          <div class="col">
+            <nav aria-label="breadcrumb" class="d-none d-lg-block">
+              <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#">首頁</a></li>
+                <li class="breadcrumb-item"><a href="#">日本</a></li>
+                <li class="breadcrumb-item"><a href="#">關西</a></li>
+                <li class="breadcrumb-item"><a href="#">大阪</a></li>
+                <li class="breadcrumb-item active" aria-current="page">阿倍野Harukas300觀覽台</li>
+              </ol>
+            </nav>
+            <div class="d-flex mb-8 mb-lg-6 rounded-lg-4">
+              <div class="me-lg-2">
+                <img class="imgFull" src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/site/harukas-1.png?raw=true" alt="harukas-1">
+              </div>
+              <div class="d-none d-lg-block img-col position-relative">
+                <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/site/harukas-2.png?raw=true" alt="harukas-2" class="mb-2">
+                <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/site/harukas-3.png?raw=true" alt="harukas-3">
+                <button type="button" class="btn btn-outline-primary bg-neutral-40 position-absolute bottom-0 end-0 fw-bold px-7 py-4 btnMore-transform">查看更多</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mb-8 mb-lg-0 row gx-6" >
+          <div class="col-lg-8">
+            <div class="p-6 rounded-5 bg-primary-10">
+              <div class="d-lg-flex align-items-center mb-lg-6 ">
+                <h2 class="fw-bold fs-5 fs-lg-3 me-lg-2 mb-2 mb-lg-0">阿倍野Harukas300觀覽台</h2>
+                <p class="text-primary-100 p-2 fw-bold "><i class="bi bi-heart me-2"></i>收藏</p>
+              </div>
+              <div class="d-flex mb-6 flex-wrap flex-lg-nowrap">
+                <p class="d-flex align-items-center border-end pe-3 mb-3 mb-lg-0 ">
+                  <i class="bi bi-star-fill me-1 " style="color: #F6BD2B;"></i>
+                  <span class="fw-bold me-3" >4.8</span>
+                  <span class="text-neutral-60">(1029)</span>
+                </p>
+                <p class="px-3 border-end me-3">1,000+ 個已訂購</p>
+                <p class="px-3 ps-0 ps-lg-2"><i class="bi bi-geo-alt me-1"></i>阿倍野 HARUKAS 300 海闊天空展望台</p>
+              </div>
+              <ul class="mb-lg-6 list-style-disc">
+                <li>登上日本最高摩天大樓，從 300 公尺高空飽覽大阪全景，日夜皆美、四季皆宜。</li>
+                <li>58 樓設有空中庭園與 Sky Garden 餐廳，在都市高處也能享受放鬆綠意與美食饗宴。</li>
+                <li>60 樓空中迴廊以全景設計打造，無論白天或黃昏，都能盡覽大阪市區與天際線。</li>
+                <li>園區內集結多間熱門品牌與伴手禮店，提供現場退稅服務，讓你購物更便利。</li>
+              </ul>
+              <p><a class="text" href="#">查看更多<i class="bi bi-chevron-right ms-2"></i></a></p>
+            </div>
+          </div>
+          <div class="col-lg-4 d-none d-lg-block h-auto">
+            <div class="p-lg-6 rounded-5 bg-white border border-neutral-40 h-100 ">
+              <div class="d-flex flex-column justify-content-between h-100">
+                <div>
+                  <p class="badge bg-alert-10 text-alert-100 px-3 mb-4">限定優惠 75 折</p>
+                  <h3 class="fw-bold fs-3 mb-1">NT$ 415</h3>
+                  <p class="text-neutral-60"><s>NT$ 520</s></p>
+                </div>
+                <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                  <span class="txt-open">取消選擇</span>
+                  <span class="txt-close">選擇方案</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <section class="bg-primary-10 selectOption">
+      <div class="container-lg py-lg-13 py-8">
+        <div class="row mb-4 mb-lg-6">
+          <div class="col">
+            <h2 class="fw-bold text-primary-100 fs-3 mb-6"># 選擇方案</h2>
+            <div class="rounded-5 overflow-hidden">
+              <div class="bg-primary-100 p-6 position-relative accordion-header" id="headingOne">
+                <h2 class="fw-bold fs-lg-3 text-white">熱門選擇</h2>
+                <img class="position-absolute top-0 start-0 title-hashtag " src="/assets/images/bg-deco.svg" alt="bg-deco">
+              </div>
+              <div class="bg-white">
+                <div class="p-4 p-lg-6 border-bottom border-neutral-40">
+                  <div class="d-lg-flex">
+                    <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/site/harukas-2.png?raw=true" class="me-4 rounded-4 mb-4 mb-lg-0" style="max-width: 200px;" alt="harukas-2">
+                    <div>
+                      <h4 class="fw-bold mb-lg-4 fs-6 mb-4 mb-lg-0">海闊天空展望台門票</h4>
+                      <div class="tagGroup mb-7 ">
+                        <span class="badge bg-neutral-40 mb-2">立即確認</span>
+                        <span class="badge bg-neutral-40">有效期：60 天</span>
+                        <span class="badge bg-neutral-40">出示憑證入場</span>
+                        <span class="badge bg-neutral-40">兌換前可免費取消</span>
+                      </div>
+                      <ul class="list-style-disc">
+                        <li>阿倍野展望台門票僅限使用一次，退場後無法再次入場。</li>
+                        <li>出發前請再次確認設施是否正常營業，請參考官網。如遇臨時休館，恕不另行通知。</li>
+                      </ul>
+                    </div>
+                    <div class="d-flex justify-content-between justify-content-lg-end priceContainer">
+                      <div class="me-6">
+                        <p class="fw-bold fs-5 mb-1">NT$ 415</p>
+                        <p class="text-neutral-60"><s>NT$ 520</s></p>
+                      </div>
+                      <button class="btn btn-outline-primary" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                        <span class="txt-open">取消選擇</span>
+                        <span class="txt-close">選擇</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div id="collapseOne" class="accordion-collapse collapse optionDetail py-8 px-6" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                  <div class="mb-8">
+                    <h3 class="fw-bold fs-6 mb-6">方案詳情</h3>
+                    <ul class="bg-neutral-10 rounded-4 ps-0">
+                      <li class="border-bottom border-neutral-40 d-lg-flex p-4">
+                        <p class="fw-bold me-12 mb-4" style="width: 120px;">關於此方案</p>
+                        <p><i class="bi bi-coin me-2" style="width: 120px;"></i>免費取消！</p>
+                      </li>
+                      <li class="border-bottom border-neutral-40 d-lg-flex p-4">
+                        <p class="fw-bold me-12 mb-4" style="width: 120px;">費用包含</p>
+                        <p><i class="bi bi-check-circle text-success-100 me-2"></i>阿倍野展望台門票 HARUKAS 300</p>
+                      </li>
+                      <li class="border-bottom border-neutral-40 d-lg-flex p-4">
+                        <p class="fw-bold me-12 mb-4" style="width: 120px;">費用不包含</p>
+                        <p><i class="bi bi-x-circle me-2 text-neutral-60"></i>個人消費<i class="bi bi-x-circle ms-7 me-2 text-neutral-60"></i>以上未提及消費</p>
+                      </li>                    
+                      <li class="border-bottom border-neutral-40 d-lg-flex p-4">
+                        <p class="fw-bold me-12 mb-4 flex-shrink-0" style="width: 120px;">取消政策</p>
+                        <p>由於站內商品來自全球各地，訂單取消時間將依該供應商所在時區判定。供應商需 2-5 個工作天進行取消流程，依照您購買的商品取消政策收取手續費，並於取消流程完成後14 個工作天內退款。</p>
+                      </li>
+                      <li class="border-bottom border-neutral-40 d-lg-flex p-4">
+                        <p class="fw-bold me-12 mb-4" style="width: 120px;">憑證兌換期限</p>
+                        <p>自開票日算起 60日 之內兌換有效，逾期無效</p>
+                      </li>                                        
+                    </ul>
+                  </div>
+                  <div class="d-lg-flex row gx-12 pb-8">
+                    <div class="col-12 col-lg-6 mb-8 mb-lg-0">
+                      <h3 class="fw-bold fs-6 mb-6">選擇日期及選項</h3>
+                      <div id="airDatepicker" class="w-100"></div>
+                    </div>
+                    <div class="col-12 col-lg-6">
+                      <h3 class="fw-bold fs-6 mb-6">選擇數量</h3>
+                      <div class="d-lg-flex justify-content-between align-items-center">
+                        <p class="text-neutral-80 mb-3 mb-lg-0">每張<span class="ms-2 fw-bold fs-6 text-neutral-100">NT$ 415</span></p>
+                        <div class="input-group justify-content-start justify-content-lg-end w-auto flex-shrink-1  ">
+                          <button class="btn btn-outline-neutral-40 rounded-circle p-4 text-primary-100" style="width: 56px;height: 56px;" type="button" id="btn-minus">-</button>
+                          <input type="text" class="form-control text-center border-0 w-100 p-0" id="quantity" value="2" readonly style="flex: 0 0 60px;min-width: 60px;" >
+                          <button class="btn btn-outline-neutral-40 rounded-circle p-4 text-primary-100" style="width: 56px;height: 56px;" type="button" id="btn-plus">+</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="pt-8 d-lg-flex border-top border-neutral-40">
+                    <div class="ms-auto me-6 text-end ">
+                      <p>總金額</p>
+                      <p class="fw-bold fs-5">NT$ 830</p>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                      <button type="button" class="btn btn-primary-60 text-white fw-bold btn-w-50 me-lg-2">加入購物車</button>
+                      <button type="button" class="btn btn-primary fw-bold btn-w-50">立即訂購</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row mb-4 mb-lg-6">
+          <div class="col">
+            <div class="rounded-5 overflow-hidden">
+              <div class="bg-primary-60 p-6 position-relative accordion-header" id="headingOne">
+                <h2 class="fw-bold fs-lg-3 text-white">套裝行程</h2>
+                <img class="position-absolute top-0 start-0 title-hashtag " src="/assets/images/bg-deco.svg" alt="bg-deco">
+              </div>
+              <div class="bg-white">
+                <div class="p-4 p-lg-6 border-bottom border-neutral-40">
+                  <div class="d-lg-flex">
+                    <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/site/site-1.png?raw=true" class="me-4 rounded-4 mb-4 mb-lg-0" style="max-width: 200px;" alt="site-1">
+                    <div>
+                      <h4 class="fw-bold mb-lg-4 fs-6 mb-4 mb-lg-0">【超值優惠】阿倍野展望台門票 HARUKAS 300 + HARUKA 關西機場→天王寺（單程票）</h4>
+                      <div class="tagGroup mb-7 ">
+                        <span class="badge bg-neutral-40 mb-2">立即確認</span>
+                        <span class="badge bg-neutral-40">有效期：60 天</span>
+                        <span class="badge bg-neutral-40">出示憑證入場</span>
+                        <span class="badge bg-neutral-40">兌換前可免費取消</span>
+                      </div>
+                      <ul class="list-style-disc">
+                        <li>HARUKA 關西機場→天王寺（單程票）相關訊息，請參考日本關西機場 KIX 機場快線 HARUKA 車票。</li>
+                        <li>阿倍野展望台門票僅限使用一次，退場後無法再次入場。</li>
+                      </ul>
+                    </div>
+                    <div class="d-flex justify-content-between justify-content-lg-end priceContainer">
+                      <div class="me-6">
+                        <p class="fw-bold fs-5 mb-1">NT$ 522</p>
+                        <p class="text-neutral-60"><s>NT$ 630</s></p>
+                      </div>
+                      <button class="btn btn-outline-primary" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        <span class="txt-open">取消選擇</span>
+                        <span class="txt-close">選擇</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div id="collapseTwo" class="accordion-collapse collapse optionDetail py-8 px-6" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                  <div class="mb-8">
+                    <h3 class="fw-bold fs-6 mb-6">方案詳情</h3>
+                    <ul class="bg-neutral-10 rounded-4 ps-0">
+                      <li class="border-bottom border-neutral-40 d-lg-flex p-4">
+                        <p class="fw-bold me-12 mb-4" style="width: 120px;">關於此方案</p>
+                        <p><i class="bi bi-coin me-2" style="width: 120px;"></i>免費取消！</p>
+                      </li>
+                      <li class="border-bottom border-neutral-40 d-lg-flex p-4">
+                        <p class="fw-bold me-12 mb-4" style="width: 120px;">費用包含</p>
+                        <p><i class="bi bi-check-circle text-success-100 me-2"></i>阿倍野展望台門票 HARUKAS 300</p>
+                      </li>
+                      <li class="border-bottom border-neutral-40 d-lg-flex p-4">
+                        <p class="fw-bold me-12 mb-4" style="width: 120px;">費用不包含</p>
+                        <p><i class="bi bi-x-circle me-2 text-neutral-60"></i>個人消費<i class="bi bi-x-circle ms-7 me-2 text-neutral-60"></i>以上未提及消費</p>
+                      </li>                    
+                      <li class="border-bottom border-neutral-40 d-lg-flex p-4">
+                        <p class="fw-bold me-12 mb-4 flex-shrink-0" style="width: 120px;">取消政策</p>
+                        <p>由於站內商品來自全球各地，訂單取消時間將依該供應商所在時區判定。供應商需 2-5 個工作天進行取消流程，依照您購買的商品取消政策收取手續費，並於取消流程完成後14 個工作天內退款。</p>
+                      </li>
+                      <li class="border-bottom border-neutral-40 d-lg-flex p-4">
+                        <p class="fw-bold me-12 mb-4" style="width: 120px;">憑證兌換期限</p>
+                        <p>自開票日算起 60日 之內兌換有效，逾期無效</p>
+                      </li>                                        
+                    </ul>
+                  </div>
+                  <div class="d-lg-flex row gx-12 pb-8">
+                    <div class="col-12 col-lg-6 mb-8 mb-lg-0">
+                      <h3 class="fw-bold fs-6 mb-6">選擇日期及選項</h3>
+                      <div id="airDatepicker" class="w-100"></div>
+                    </div>
+                    <div class="col-12 col-lg-6">
+                      <h3 class="fw-bold fs-6 mb-6">選擇數量</h3>
+                      <div class="d-lg-flex justify-content-between align-items-center">
+                        <p class="text-neutral-80 mb-3 mb-lg-0">每張<span class="ms-2 fw-bold fs-6 text-neutral-100">NT$ 415</span></p>
+                        <div class="input-group justify-content-start justify-content-lg-end w-auto flex-shrink-1  ">
+                          <button class="btn btn-outline-neutral-40 rounded-circle p-4 text-primary-100" style="width: 56px;height: 56px;" type="button" id="btn-minus">-</button>
+                          <input type="text" class="form-control text-center border-0 w-100 p-0" id="quantity" value="2" readonly style="flex: 0 0 60px;min-width: 60px;" >
+                          <button class="btn btn-outline-neutral-40 rounded-circle p-4 text-primary-100" style="width: 56px;height: 56px;" type="button" id="btn-plus">+</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="pt-8 d-lg-flex border-top border-neutral-40">
+                    <div class="ms-auto me-6 text-end ">
+                      <p>總金額</p>
+                      <p class="fw-bold fs-5">NT$ 830</p>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                      <button type="button" class="btn btn-primary-60 text-white fw-bold btn-w-50 me-lg-2">加入購物車</button>
+                      <button type="button" class="btn btn-primary fw-bold btn-w-50">立即訂購</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>          
+        </div>
+        <div class="row mb-4 mb-lg-6">
+          <div class="col">
+            <div class="rounded-5 overflow-hidden">
+              <div class="bg-white">
+                <div class="p-4 p-lg-6 border-bottom border-neutral-40">
+                  <div class="d-lg-flex">
+                    <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/site/site-2.png?raw=true" class="me-4 rounded-4 mb-4 mb-lg-0" style="max-width: 200px;" alt="site-2">
+                    <div>
+                      <h4 class="fw-bold mb-lg-4 fs-6 mb-4 mb-lg-0">阿倍野展望台門票 HARUKAS 300｜附章魚燒兌換劵</h4>
+                      <div class="tagGroup mb-7 ">
+                        <span class="badge bg-neutral-40 mb-2">立即確認</span>
+                        <span class="badge bg-neutral-40">有效期：60 天</span>
+                        <span class="badge bg-neutral-40">出示憑證入場</span>
+                        <span class="badge bg-neutral-40">兌換前可免費取消</span>
+                      </div>
+                      <ul class="list-style-disc">
+                        <li>請於使用當天前往阿倍野HARUKAS300展望台16樓服務台出示QRcodode掃碼領取展望台入場劵及章魚燒兌換劵</li>
+                        <li>58樓餐廳不開放預訂座位及選位，使用當天有可能因用餐人數眾多而沒有位置，敬請見諒。</li>
+                        <li>工作人員會隨機選章魚燒提供給客人。無法自由選擇。敬請見諒。</li>
+                        <li>章魚燒請於指定出發日當天兌換，逾期無效。</li>
+                      </ul>
+                    </div>
+                    <div class="d-flex justify-content-between justify-content-lg-end priceContainer">
+                      <div class="me-6">
+                        <p class="fw-bold fs-5 mb-1">NT$ 478</p>
+                        <p class="text-neutral-60"><s>NT$ 630</s></p>
+                      </div>
+                      <button class="btn btn-outline-primary" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        <span class="txt-open">取消選擇</span>
+                        <span class="txt-close">選擇</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div id="collapseTwo" class="accordion-collapse collapse optionDetail py-8 px-6" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                  <div class="mb-8">
+                    <h3 class="fw-bold fs-6 mb-6">方案詳情</h3>
+                    <ul class="bg-neutral-10 rounded-4 ps-0">
+                      <li class="border-bottom border-neutral-40 d-lg-flex p-4">
+                        <p class="fw-bold me-12 mb-4" style="width: 120px;">關於此方案</p>
+                        <p><i class="bi bi-coin me-2" style="width: 120px;"></i>免費取消！</p>
+                      </li>
+                      <li class="border-bottom border-neutral-40 d-lg-flex p-4">
+                        <p class="fw-bold me-12 mb-4" style="width: 120px;">費用包含</p>
+                        <p><i class="bi bi-check-circle text-success-100 me-2"></i>阿倍野展望台門票 HARUKAS 300</p>
+                      </li>
+                      <li class="border-bottom border-neutral-40 d-lg-flex p-4">
+                        <p class="fw-bold me-12 mb-4" style="width: 120px;">費用不包含</p>
+                        <p><i class="bi bi-x-circle me-2 text-neutral-60"></i>個人消費<i class="bi bi-x-circle ms-7 me-2 text-neutral-60"></i>以上未提及消費</p>
+                      </li>                    
+                      <li class="border-bottom border-neutral-40 d-lg-flex p-4">
+                        <p class="fw-bold me-12 mb-4 flex-shrink-0" style="width: 120px;">取消政策</p>
+                        <p>由於站內商品來自全球各地，訂單取消時間將依該供應商所在時區判定。供應商需 2-5 個工作天進行取消流程，依照您購買的商品取消政策收取手續費，並於取消流程完成後14 個工作天內退款。</p>
+                      </li>
+                      <li class="border-bottom border-neutral-40 d-lg-flex p-4">
+                        <p class="fw-bold me-12 mb-4" style="width: 120px;">憑證兌換期限</p>
+                        <p>自開票日算起 60日 之內兌換有效，逾期無效</p>
+                      </li>                                        
+                    </ul>
+                  </div>
+                  <div class="d-lg-flex row gx-12 pb-8">
+                    <div class="col-12 col-lg-6 mb-8 mb-lg-0">
+                      <h3 class="fw-bold fs-6 mb-6">選擇日期及選項</h3>
+                      <div id="airDatepicker" class="w-100"></div>
+                    </div>
+                    <div class="col-12 col-lg-6">
+                      <h3 class="fw-bold fs-6 mb-6">選擇數量</h3>
+                      <div class="d-lg-flex justify-content-between align-items-center">
+                        <p class="text-neutral-80 mb-3 mb-lg-0">每張<span class="ms-2 fw-bold fs-6 text-neutral-100">NT$ 415</span></p>
+                        <div class="input-group justify-content-start justify-content-lg-end w-auto flex-shrink-1  ">
+                          <button class="btn btn-outline-neutral-40 rounded-circle p-4 text-primary-100" style="width: 56px;height: 56px;" type="button" id="btn-minus">-</button>
+                          <input type="text" class="form-control text-center border-0 w-100 p-0" id="quantity" value="2" readonly style="flex: 0 0 60px;min-width: 60px;" >
+                          <button class="btn btn-outline-neutral-40 rounded-circle p-4 text-primary-100" style="width: 56px;height: 56px;" type="button" id="btn-plus">+</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="pt-8 d-lg-flex border-top border-neutral-40">
+                    <div class="ms-auto me-6 text-end ">
+                      <p>總金額</p>
+                      <p class="fw-bold fs-5">NT$ 830</p>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                      <button type="button" class="btn btn-primary-60 text-white fw-bold btn-w-50 me-lg-2">加入購物車</button>
+                      <button type="button" class="btn btn-primary fw-bold btn-w-50">立即訂購</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>          
+        </div>
+      </div>
+    </section>
+    <section class="productDetail">
+      <div class="container-lg py-8 py-lg-13">
+        <div class="row justify-content-between position-relative">
+          <div class="col-12 col-lg-10">
+            <div data-bs-spy="scroll" data-bs-target="#list-product" data-bs-offset="0" class="scrollspy-example" tabindex="0">
+              <div class="position-relative">
+                <h2 id="list-item-1" class="fw-bold text-primary-100 fs-3 mb-6"># 選擇方案</h2>
+                <h3 class="fs-7 ">－ 景點介紹 －</h3>
+                <ul class="list-style-disc mb-6">
+                  <li>阿倍野 HARUKAS <br>
+                    HARUKAS 是 2014 年 3 月 7 日正式開幕的大阪必去新地標，集結了商城、飯店、美術館與展望台等多元功能，欣賞美景之餘還可購物、享受美食。阿倍野 60 樓 360 度的空中迴廊，以落地鋼化玻璃包圍展望台四周，若天候條件較佳，還可將京都到六甲山脈、明石海峽大橋到淡路島、生駒山脈，以及關西國際機場等廣大景色一覽無遺。此外，特別推薦夜晚限定的燈光音樂秀，當燈光與音樂在夜晚的空中庭園與空中走廊之間交錯，絕對是一場難得的感官饗宴！
+                  </li>
+                </ul>
+                <h3 class="fs-7 ">－ 阿倍野美術館 展覽介紹 －</h3>
+                <ul class="list-style-disc">
+                  <li>幻想旅行導遊：尚-米歇爾·福隆</li>
+                  <li>展覽期間：2025年4月5日（六）～2025年6月22日（日）</li>
+                  <li>尚-米歇爾·福隆（Jean-Michel Folon，1934-2005）是一位來自比利時的獨特藝術家。他的作品既詩意盎然又充滿幽默感，透過柔和的色彩與輕盈的筆觸，帶領觀眾踏上一場奇幻之旅，並傳遞對這個世界各種現象的深刻啟發，充滿豐富的情感與訊息。為了紀念福隆逝世20週年，以及他生前創立的「福隆基金會」成立25週年，本次展覽將展出約230件多樣的作品，包括繪畫、雕塑、海報等，向大家展現福隆溫暖且深邃的藝術魅力。</li>
+                </ul>
+                <div class="d-none d-lg-block">
+                  <p class="mb-6">從 60 樓的觀景樓層，俯瞰 360 度充滿活力的大阪</p>
+                  <img class="rounded-5" src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/site/harukas-4.png?raw=true" alt="harukas-4">
+                </div>
+                <div class="bg-liner position-absolute bottom-0 d-flex justify-content-center">
+                  <button type="button" class="btn btn-primary" style="padding: 16px 100px;">
+                    展開更多
+                  </button>
+                </div>
+              </div>
+              <div class="py-8 border-top border-neutral-40 mb-8 border-bottom" style="margin-top: 96px;">
+                <h2 id="list-item-2" class="fw-bold text-primary-100 fs-3 mb-6"># 如何使用</h2>
+                <h3 class="fw-bold fs-7 mb-2">憑證使用方式</h3>
+                <ul class="p-0">
+                  <li>現場請出示 QR code</li>
+                  <li>請至阿倍野 HARUKAS 300 展望台 16 樓櫃檯出示電子憑證。</li>
+                </ul>
+              </div>
+              <div>
+                <h2 id="list-item-3" class="fw-bold text-primary-100 fs-3 mb-6"># 旅人評論</h2>
+                <div class="card border-0 p-7 rounded-5 mb-4 mb-lg-6" style="box-shadow: 0px 4px 40px 0px rgba(0, 0, 0, 0.1);">
+                  <div class="d-lg-flex">
+                    <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/site/avatar-1.png?raw=true" class="card-img-top mb-6 mb-lg-0" alt="avatar-1" style="height: 60px;width: 60px;">
+                    <div class="card-body p-0 ms-lg-6">
+                      <h3 class="card-title fs-7 mb-1">無聊工程師 Brian</h3>
+                      <p class="mb-4">
+                        <span class="me-2 text-primary-60">
+                          <i class="bi bi-star-fill me-1"></i>
+                          <i class="bi bi-star-fill me-1"></i>
+                          <i class="bi bi-star-fill me-1"></i>
+                          <i class="bi bi-star-fill me-1"></i>
+                          <i class="bi bi-star-fill"></i>
+                        </span>
+                        2025-03-24
+                      </p>
+                      <div class="bg-neutral-10 rounded-4 p-4">
+                        <h4 class="fs-7 fw-bold mb-3">覺得自己像在當鋼鐵人</h4>
+                        <p>本來只是想吹吹冷氣看風景，結果一站上去我竟然以為自己是要起飛的鋼鐵人。 全大阪通通收服底，還順便看到前女友住在哪一層，讚。</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="card border-0 p-7 rounded-5 mb-4 mb-lg-6" style="box-shadow: 0px 4px 40px 0px rgba(0, 0, 0, 0.1);">
+                  <div class="d-lg-flex">
+                    <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/site/avatar-2.png?raw=true" class="card-img-top mb-6 mb-lg-0" alt="avatar-2" style="height: 60px;width: 60px;">
+                    <div class="card-body p-0 ms-lg-6">
+                      <h3 class="card-title fs-7 mb-1">愛旅遊的林阿姨</h3>
+                      <p class="mb-4">
+                        <span class="me-2 text-primary-60">
+                          <i class="bi bi-star-fill me-1"></i>
+                          <i class="bi bi-star-fill me-1"></i>
+                          <i class="bi bi-star-fill me-1"></i>
+                          <i class="bi bi-star-fill me-1"></i>
+                          <i class="bi bi-star-fill"></i>
+                        </span>
+                        2025-01-30
+                      </p>
+                      <div class="bg-neutral-10 rounded-4 p-4">
+                        <h4 class="fs-7 fw-bold mb-3">退休生活安排得剛剛好</h4>
+                        <p>
+                          以前只有年輕人在打卡，這次我也來插旗！從 58 樓看風景、60 樓走一圈，還順便在 Sky Garden 吃個甜點，人生沒這麼輕鬆啦！還有退稅服務耶～貼心！
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="card border-0 p-7 rounded-5 mb-4 mb-lg-6" style="box-shadow: 0px 4px 40px 0px rgba(0, 0, 0, 0.1);">
+                  <div class="d-lg-flex">
+                    <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/site/avatar-3.png?raw=true" class="card-img-top mb-6 mb-lg-0" alt="avatar-3" style="height: 60px;width: 60px;">
+                    <div class="card-body p-0 ms-lg-6">
+                      <h3 class="card-title fs-7 mb-1">財富對折師阿哲</h3>
+                      <p class="mb-4">
+                        <span class="me-2 text-primary-60">
+                          <i class="bi bi-star-fill me-1"></i>
+                          <i class="bi bi-star-fill me-1"></i>
+                          <i class="bi bi-star-fill me-1"></i>
+                          <i class="bi bi-star-fill me-1"></i>
+                          <i class="bi bi-star-fill"></i>
+                        </span>
+                        2024-05-29
+                      </p>
+                      <div class="bg-neutral-10 rounded-4 p-4">
+                        <h4 class="fs-7 fw-bold mb-3">第一次帶女友出國，股票先不看了</h4>
+                        <p>想不到第一次出國就被女友說「太會安排了吧❤️」 看完夜景還能順便退稅、吃飯、買禮物，一張票搞定，男人就該這樣做事！</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="card border-0 p-7 rounded-5 " style="box-shadow: 0px 4px 40px 0px rgba(0, 0, 0, 0.1);">
+                  <div class="d-lg-flex">
+                    <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week8/site/avatar-4.png?raw=true" class="card-img-top mb-6 mb-lg-0" alt="avatar-4" style="height: 60px;width: 60px;">
+                    <div class="card-body p-0 ms-lg-6">
+                      <h3 class="card-title fs-7 mb-1">麗莎｜帶你玩遍全世界</h3>
+                      <p class="mb-4">
+                        <span class="me-2 text-primary-60">
+                          <i class="bi bi-star-fill me-1"></i>
+                          <i class="bi bi-star-fill me-1"></i>
+                          <i class="bi bi-star-fill me-1"></i>
+                          <i class="bi bi-star-fill me-1"></i>
+                          <i class="bi bi-star-fill"></i>
+                        </span>
+                        2024-04-23
+                      </p>
+                      <div class="bg-neutral-10 rounded-4 p-4">
+                        <h4 class="fs-7 fw-bold mb-3">IG狂打卡模式啟動</h4>
+                        <p>光那個透明玻璃窗我就拍了 30 張，爽度不同凡響夕陽照下來直接幫我自動磨皮濾鏡，根本不用修圖！</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>                                                
+              </div>
+            </div>
+          </div>
+          <div class="col-1 d-none d-lg-block">
+            <div id="list-product" class="list-group list-group position-sticky top-50">
+              <a class="list-group-item list-group-item-action fw-bold p-0 mb-4" href="#list-item-1">選擇方案</a>
+              <a class="list-group-item list-group-item-action fw-bold p-0 mb-4" href="#list-item-2">如何使用</a>
+              <a class="list-group-item list-group-item-action fw-bold p-0 mb-4" href="#list-item-3">旅人評論</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <%- include('./layout/footer'); -%>
+
+    <script src="https://cdn.jsdelivr.net/npm/air-datepicker@3.6.0/air-datepicker.js"></script>
+    <script type="module" src="../main.js"></script>
+  </body>
+</html>
